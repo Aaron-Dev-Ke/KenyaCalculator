@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KenyaCalculator | Official Website</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fb;color:#182337}
+header{background:#092b24;color:white;padding:22px 8%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:24px;font-weight:bold}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(135deg,#073b30,#087b55);color:white}
+.hero h1{font-size:44px;margin:0 0 15px}
+.hero p{font-size:18px;line-height:1.7}
+.btn{display:inline-block;background:#f4c542;color:#17251d;text-decoration:none;padding:16px 28px;border-radius:8px;font-weight:bold;margin-top:20px}
+section{max-width:950px;margin:35px auto;padding:30px;background:white;border-radius:12px}
+h2{color:#087b55}
+.details{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:15px}
+.item{background:#f0f6f3;padding:18px;border-radius:8px}
+footer{text-align:center;background:#092b24;color:white;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">🇰🇪 KenyaCalculator</div>
+<div>Official Website</div>
+</header>
+
+<div class="hero">
+<h1>KenyaCalculator</h1>
+<p>A simple and useful Windows desktop calculator application.<br>
+Developed by Aaron.</p>
+<a class="btn" href="https://github.com/Aaron-Dev-Ke/KenyaCalculator/releases/download/v1.0.0/KenyaCalculator-Setup-1.0.0-x64.exe">DOWNLOAD FOR WINDOWS</a>
+<p>Version 1.0.0 | Windows 64-bit</p>
+</div>
+
+<section>
+<h2>About KenyaCalculator</h2>
+<p>KenyaCalculator is a Windows desktop calculator application developed using Java. It is designed to provide users with a simple and convenient calculation experience.</p>
+</section>
+
+<section>
+<h2>Software Information</h2>
+<div class="details">
+<div class="item"><b>Application</b><p>KenyaCalculator</p></div>
+<div class="item"><b>Version</b><p>1.0.0</p></div>
+<div class="item"><b>Developer</b><p>Aaron</p></div>
+<div class="item"><b>Technology</b><p>Java</p></div>
+<div class="item"><b>Platform</b><p>Windows 64-bit</p></div>
+<div class="item"><b>Compatibility</b><p>Windows 10 and 11</p></div>
+</div>
+</section>
+
+<section>
+<h2>Installation Guide</h2>
+<ol>
+<li>Click the Download for Windows button.</li>
+<li>Download the KenyaCalculator installer.</li>
+<li>Open the downloaded installer.</li>
+<li>Follow the installation instructions.</li>
+<li>Launch KenyaCalculator.</li>
+</ol>
+</section>
+
+<section>
+<h2>Developer</h2>
+<p>Created and maintained by <b>Aaron</b>.</p>
+<p>GitHub: <a href="https://github.com/Aaron-Dev-Ke">Aaron-Dev-Ke</a></p>
+<p>For official releases and updates, visit our GitHub repository.</p>
+<a href="https://github.com/Aaron-Dev-Ke/KenyaCalculator/releases" class="btn">VIEW ALL RELEASES</a>
+</section>
+
+<footer>
+<p>© 2026 KenyaCalculator | Developed by Aaron</p>
+<p>Official KenyaCalculator Website</p>
+</footer>
+</body>
+</html>
